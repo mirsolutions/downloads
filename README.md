@@ -18,7 +18,7 @@ Each app has a **5-day free trial** with every feature and needs no card. Window
 
 ## What the apps connect to
 
-Balloon Studio sends nothing. ERIC makes a licence time check that carries no drawing data, and contacts an AI service only if you add your own key. Every connection is listed for IT approval on [What leaves your PC](https://drawingops.com/what-leaves-your-pc).
+Both apps make a licence time check over the internet that carries no drawing data. ERIC also contacts an AI service, but only if you add your own key. Every connection is listed for IT approval on [What leaves your PC](https://drawingops.com/what-leaves-your-pc).
 
 ## Questions
 
